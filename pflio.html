@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanka R | AI & DS Engineer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f7f9fc;
+      color: #0b3d91;
+    }
+
+    header {
+      background: url('ai_banner.jpg') center/cover no-repeat;
+      text-align: center;
+      padding: 60px 20px;
+      color: #fff;
+      position: relative;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(11, 61, 145, 0.6);
+      z-index: 0;
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1, header p, header .quote {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1em;
+      margin-bottom: 5px;
+    }
+
+    header .quote {
+      font-style: italic;
+      font-size: 1.05em;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #0b3d91;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      padding: 10px 18px;
+      font-weight: 600;
+      transition: 0.3s;
+      margin: 3px;
+    }
+
+    nav a:hover {
+      background-color: #062e6b;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #0b3d91;
+      border-bottom: 3px solid #0b3d91;
+      display: inline-block;
+      margin-bottom: 25px;
+      padding-bottom: 5px;
+      font-size: 2em;
+    }
+
+    .about p {
+      line-height: 1.7;
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+
+    .projects .project, .achievements .card, .skills .card, .platforms .card {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .projects .project:hover,
+    .achievements .card:hover,
+    .skills .card:hover,
+    .platforms .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    .projects h3, .achievements h3, .skills h3, .platforms h3 {
+      color: #0b3d91;
+      margin-bottom: 10px;
+    }
+
+    .projects a {
+      color: #0649b2;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .projects a:hover {
+      text-decoration: underline;
+    }
+
+    .skills ul, .interests ul, .achievements ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .skills li {
+      background-color: #0b3d91;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 25px;
+      font-size: 0.9em;
+    }
+
+    .certifications iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      margin-top: 20px;
+    }
+
+    .platforms {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .platforms .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 180px;
+      text-align: center;
+      padding: 20px;
+      background: #f4f8ff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .platforms img {
+      width: 80px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background-color: #0b3d91;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      font-size: 0.95em;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2em; }
+      .certifications iframe { height: 400px; }
+      .platforms { gap: 15px; }
+      .platforms .card { width: 140px; padding: 15px; }
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.7em; }
+      header p { font-size: 0.9em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="profile_pri.jpg" alt="Priyanka R">
+    <h1>Priyanka R</h1>
+    <p>📍 Tirupur | 📧 priyankaravichandran111@gmail.com | 📞 +91 8148263381</p>
+    <p class="quote">“I'm a curious learner who's going to help your company with my consistency and knowledge.”</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#resume">Resume</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#skills">Key Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#interests">Interests</a>
+    <a href="#platforms">Coding Platforms</a>
+    <a href="https://github.com/priyanka-riya" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/priyanka-ravichandran-53697a2a6" target="_blank">LinkedIn</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I’m a committed B.Tech student specializing in <b>Artificial Intelligence and Data Science</b>, currently in my final year (Expected 2026). I have a strong passion for programming, AI, and data analytics. I’ve led multiple AI-based projects that enhance productivity and automation.</p>
+    <p>I served as the <b>Vice President of Thrive in AI Club</b>, where I demonstrated leadership, collaboration, and problem-solving abilities. I’m driven by curiosity, creativity, and a passion for innovation.</p>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p><a href="Priyanka_resume_e.pdf" target="_blank">📄 View / Download My Resume</a></p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>AI Task Manager</h3>
+      <p>A smart productivity application that uses Generative AI, voice recognition, and sentiment analysis to manage tasks, set reminders, and track progress efficiently.</p>
+      <p>🔗 <a href="https://github.com/priyanka-riya/AI_TASK_MANAGER_04" target="_blank">View on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>GenAI-powered AI Routine Planner</h3>
+      <p>An AI routine planner integrated with NLP-based sentiment analysis and smart scheduling to enhance productivity through adaptive task planning.</p>
+      <p>🔗 <a href="https://github.com/priyanka-riya/GenAI-powered-AI-routine-planner-with-nlp-sentiment-analysis-notification-system" target="_blank">View on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Student Chatbot</h3>
+      <p>A student-friendly chatbot using the Hugging Face API to answer academic questions related to AI, Data Science, and Programming.</p>
+      <p>🔗 <a href="https://github.com/priyanka-riya/Students-Chatbot" target="_blank">View on GitHub</a></p>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="certifications">
+    <h2>Certifications</h2>
+    <p>Here’s one of my recent achievements:</p>
+    <iframe src="Deloitte_DataAnalytics.pdf"></iframe>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Key Skills</h2>
+    <ul>
+      <li>Python</li>
+      <li>Machine Learning</li>
+      <li>Deep Learning</li>
+      <li>Data Analytics</li>
+      <li>Generative AI</li>
+      <li>Prompt Engineering</li>
+      <li>Power BI</li>
+      <li>SQL</li>
+      <li>AWS</li>
+      <li>Leadership</li>
+    </ul>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="achievements">
+    <h2>Leadership & Achievements</h2>
+    <div class="card">
+      <h3>🎯 Vice President - Thrive in AI Club</h3>
+      <p>Led AI-based initiatives and projects, demonstrating leadership and collaboration skills.</p>
+    </div>
+    <div class="card">
+      <h3>🏆 2nd Place – Project Expo 2024 & 2025</h3>
+    </div>
+    <div class="card">
+      <h3>🏅 1st Place – Conference Paper Presentation</h3>
+    </div>
+  </section>
+
+  <!-- Coding Platforms -->
+  <section id="platforms" class="platforms">
+    <h2>Competitive Coding</h2>
+    <p>Completed 300+ problems across top coding platforms:</p>
+    <div class="card">
+      <img src="leetcode_logo.png" alt="LeetCode">
+      <h3>LeetCode</h3>
+      <p>150+ Problems Solved</p>
+    </div>
+    <div class="card">
+      <img src="hackerrank_logo.png" alt="HackerRank">
+      <h3>HackerRank</h3>
+      <p>100+ Problems Solved</p>
+    </div>
+    <div class="card">
+      <img src="geeksforgeeks_logo.png" alt="GeeksforGeeks">
+      <h3>GeeksforGeeks</h3>
+      <p>50+ Problems Solved</p>
+    </div>
+  </section>
+
+  <!-- Interests Section -->
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>🎨 Painting | ✍️ Content Writing | 📚 Knowledge Sharing</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Priyanka R | Built with 💙 using HTML, CSS, and JavaScript
+  </footer>
+
+</body>
+</html>
